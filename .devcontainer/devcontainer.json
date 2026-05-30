@@ -20,10 +20,12 @@
 			"version": "latest",
 			"dockerDashComposeVersion": "v2"
 		},
-        // Add Kubernetes support with k3d and the kubectl, and helm CLI tools.
-        "ghcr.io/rio/features/k3d:1.1.0": {},
-		"ghcr.io/rio/features/k9s:1.1.5": {},
-        "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {},
+        // Add Kubernetes support with kubectl and helm CLI tools.
+        "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {
+            "kubectl": "latest",
+            "helm": "latest",
+            "minikube": "none"
+        },
         // Add Python support.
         //"ghcr.io/devcontainers/features/python:1": {
         //    "version": "3.11"
@@ -31,10 +33,7 @@
         // Add common utilities and name non-root user.
         "ghcr.io/devcontainers/features/common-utils:2": {
             "configureZshAsDefaultShell": true
-        },
-		    "ghcr.io/devcontainers/features/sshd:1": {
-        "version": "latest"
-    }
+        }
 	},
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
